@@ -445,7 +445,127 @@
     </span>
   </a>
 </div>
- 
+
+  <style>
+  /* ===== CARD WHATSAPP DISCRETO E COMPACTO (UNIVERSAL) ===== */
+  .spx-whatsapp-card {
+    position: relative;
+    width: 100%;
+    margin: 14px auto;
+    padding: 10px 14px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #FFFFFF;
+
+    /* Fundo quase transparente (casa com qualquer tema) */
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+
+    overflow: hidden;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+    transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .spx-whatsapp-card:hover {
+    background: rgba(37, 211, 102, 0.08);
+    border-color: rgba(37, 211, 102, 0.45);
+  }
+
+  .spx-whatsapp-card:active {
+    transform: translateY(2px);
+  }
+
+  /* Ícone WhatsApp Compacto */
+  .spx-whatsapp-ico {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    background: rgba(37, 211, 102, 0.14);
+    border: 1px solid rgba(37, 211, 102, 0.35);
+  }
+
+  .spx-whatsapp-ico svg {
+    width: 21px;
+    height: 21px;
+    fill: #25D366;
+  }
+
+  /* Textos compactos */
+  .spx-whatsapp-txt {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .spx-whatsapp-txt strong {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #FFFFFF;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .spx-whatsapp-txt small {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.72);
+    margin-top: 2px;
+  }
+
+  /* Botãozinho discreto na direita */
+  .spx-whatsapp-go {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    flex: none;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .spx-whatsapp-go svg {
+    width: 14px;
+    height: 14px;
+    stroke: currentColor;
+  }
+</style>
+
+<!-- TROQUE O LINK ABAIXO PELO LINK DE CONVITE DO SEU GRUPO NO WHATSAPP -->
+<a class="spx-whatsapp-card" href="https://chat.whatsapp.com/LAvxbpePkfD8d6tg9QajjJ?s=cl&p=i&iam=2" target="_blank" rel="noopener">
+  <span class="spx-whatsapp-ico" aria-hidden="true">
+    <svg viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+    </svg>
+  </span>
+
+  <span class="spx-whatsapp-txt">
+    <strong>Entre no Grupo Oficial</strong>
+    <small>Receba novidades e ganhos no WhatsApp</small>
+  </span>
+
+  <span class="spx-whatsapp-go" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17L17 7M7 7h10v10"/>
+    </svg>
+  </span>
+</a>
+
 
   <section class="rtp-section" id="percentagesSection">
     <div class="rtp-content">
