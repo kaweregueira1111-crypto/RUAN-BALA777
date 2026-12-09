@@ -446,8 +446,8 @@
   </a>
 </div>
 
-  <style>
-  /* ===== CARD WHATSAPP DISCRETO E COMPACTO (UNIVERSAL) ===== */
+ <style>
+  /* ===== CARD WHATSAPP DISCRETO E COMPACTO COM REFLEXO ===== */
   .spx-whatsapp-card {
     position: relative;
     width: 100%;
@@ -460,12 +460,12 @@
     text-decoration: none;
     color: #FFFFFF;
 
-    /* Fundo quase transparente (casa com qualquer tema) */
-    background: rgba(255, 255, 255, 0.04);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    /* Fundo vidro com reflexo sutil */
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
 
     overflow: hidden;
     box-sizing: border-box;
@@ -473,9 +473,39 @@
     transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease;
   }
 
+  /* Feixe de reflexo diagonal passando pelo card */
+  .spx-whatsapp-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+    background: linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.06) 35%,
+      rgba(255, 255, 255, 0.24) 50%,
+      rgba(255, 255, 255, 0.06) 65%,
+      transparent 100%
+    );
+    transform: skewX(-20deg);
+    pointer-events: none;
+    animation: spx-reflexo 4.2s infinite ease-in-out;
+  }
+
+  @keyframes spx-reflexo {
+    0%, 55% {
+      left: -120%;
+    }
+    100% {
+      left: 160%;
+    }
+  }
+
   .spx-whatsapp-card:hover {
-    background: rgba(37, 211, 102, 0.08);
-    border-color: rgba(37, 211, 102, 0.45);
+    background: linear-gradient(135deg, rgba(37, 211, 102, 0.14) 0%, rgba(37, 211, 102, 0.04) 100%);
+    border-color: rgba(37, 211, 102, 0.5);
   }
 
   .spx-whatsapp-card:active {
@@ -484,6 +514,8 @@
 
   /* Ícone WhatsApp Compacto */
   .spx-whatsapp-ico {
+    position: relative;
+    z-index: 1;
     width: 36px;
     height: 36px;
     border-radius: 10px;
@@ -492,6 +524,7 @@
     place-items: center;
     background: rgba(37, 211, 102, 0.14);
     border: 1px solid rgba(37, 211, 102, 0.35);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
   }
 
   .spx-whatsapp-ico svg {
@@ -502,6 +535,8 @@
 
   /* Textos compactos */
   .spx-whatsapp-txt {
+    position: relative;
+    z-index: 1;
     flex: 1;
     min-width: 0;
     text-align: left;
@@ -528,6 +563,8 @@
 
   /* Botãozinho discreto na direita */
   .spx-whatsapp-go {
+    position: relative;
+    z-index: 1;
     width: 28px;
     height: 28px;
     border-radius: 50%;
@@ -565,6 +602,7 @@
     </svg>
   </span>
 </a>
+
 
 
   <section class="rtp-section" id="percentagesSection">
